@@ -36,7 +36,7 @@ public class TestBench {
         motor.setMode(DcMotor.RunMode.RUN_USING_ENCODER); // sets mode to run using encoder to a set speed
         ticksPerRev = motor.getMotorType().getTicksPerRev();
         motor.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE); // fully brakes motor
-        motor.setDirection(DcMotorSimple.Direction.REVERSE); // reverses direction of motor
+        motor.setDirection(DcMotor.Direction.REVERSE); // reverses direction of motor
 
         //------------- DISTANCE SENSOR -------------
         distance = hwMap.get(DistanceSensor.class, "sensor_distance");
